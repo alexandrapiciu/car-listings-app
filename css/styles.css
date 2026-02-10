@@ -1,0 +1,282 @@
+.top, .icon{
+
+	background-color: white;
+	padding: 20px;
+    margin: 20px;
+}
+
+.navigation{
+	list-style: none;
+	text-align:center;
+	padding-top: 12px;
+}
+.navigation li{
+	display: inline-block;
+	margin: 0 10 px;
+}
+.navigation a{
+	color: #574a4a;
+	font-size: 18px;
+    padding: 10px;
+	text-decoration: none;
+}
+.navigation a:hover{
+	color: #952d2d;
+}
+.top .social{
+	list-style: none;
+	text-align: right;
+	padding-top: 12px;
+}
+.top .social li{
+	display: inline-block;
+	margin-left: 10px;
+}
+#car_logo{
+    width: 100px;
+    float: left;
+    margin-right: 20px;
+    padding-top: 7px;
+    
+}
+#name_logo{
+    font-size: 18px;
+    padding: 8px;
+    text-decoration: none;
+    color: #574a4a;
+
+}
+.clear{
+    clear:both;
+}
+
+.name{
+    inline-size: auto;
+}
+.page{
+	background-color: #f1f1eeb6;
+	padding-bottom: 200px;
+
+}
+
+#profile_pic{
+    width: 30px;
+}
+#big-car-pic{
+    width: 1000px;
+    height: 400px;
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+} 
+.box{
+    background-color: #b1b1af4a;
+    margin-left: 220px;
+    margin-right: 220px;
+}
+.box h2{
+    
+    padding-top: 20px;
+}
+.box h2:hover{
+    color: #952d2d;
+
+}
+.box p{
+    text-align: justify;
+}
+.text-context{
+    padding-left: 20px;
+    padding-right: 2%;
+    padding-bottom: 30px;
+}
+.page-news{
+	background-color: #f1f1eeb6;
+	padding: 90px;
+}
+.page-news img{
+    display: block;
+    padding: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width:1000px
+}
+.left img{
+    display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width:700px
+}
+
+.aside img{
+    width: 350px;
+    display: block;
+
+}
+.left a{
+	font-size: 18px;
+    padding: 10px;
+}
+.aside a{
+	font-size: 18px;
+    padding-top: 10px;
+    padding-left: 70px;
+    text-align: justify;
+}
+.left a{
+    padding-left:  95px;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+.sign-in-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #b18653;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1; /* to be positioned above a less important part*/
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* to enable scrolling if the content is too big to fit in the view we see */
+    background-color: rgba(0,0,0,0.4); /* for a semi transparent background */
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.close-btn {
+    color: #aaa;
+    font-size: 28px;
+}
+
+.close-btn:hover {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+.social-btn {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+font-size: 16px;
+cursor: pointer;
+border: none;
+border-radius: 5px;
+}
+
+.google {
+background-color: #8999b1;
+color: white;
+}
+
+.facebook {
+background-color: #363941;
+color: white;
+}
+
+.apple {
+background-color: #000;
+color: white;
+}
+
+.email-btn {
+width: 100%;
+padding: 10px;
+margin: 10px 0;
+background-color: #b18653;
+color: white;
+font-size: 16px;
+cursor: pointer;
+border: none;
+border-radius: 5px;
+}
+.modal a{
+    color: #574a4a;
+	font-size: 18px;   
+}
+.modal a:hover{
+    color: #574a4a3b;
+}
+#maillink a{
+    color: #574a4a;
+	font-size: 18px;   
+}
+.sign-up-button{
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #b18653;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+}
+#paragraf-signup{
+    padding-top: 40px;
+}
+#logoutBtn{
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #5f9b6d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.elon {
+    width: 100px;
+    height: auto;
+}
+
+.leftp {
+    text-align: left;
+    padding: 0;
+    margin: 0;
+    width: 500px;
+}
+.middlep {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    width: 500px;
+}
+.marcel {
+    color: #b18653;
+    text-decoration: none;
+}
+
+
+#hovercontent {
+    position: fixed;
+    width: 800px;
+    height: 800px;
+    background-color: white;
+    display: none;
+    overflow: hidden;
+}
+
+#hoveriframe {
+    width: 1000px;
+    height: 1000px;
+   
+    zoom: 0.75; -moz-transform: scale(0.75); -moz-transform-origin: 0 0; 
+}

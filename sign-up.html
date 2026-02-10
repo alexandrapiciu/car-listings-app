@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Tesla</title>
+</head>
+<body>
+    <div class="top">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <img id="car_logo" src="car_logo1.jpeg" class="logo" alt="">
+                    <a id="name_logo" href="home.html">sCARs</a>
+                    <div class="clear"></div>
+                </div>
+                <div class="col-md-8">
+                    <ul class="navigation">
+                        <li><a href="cars-for-sale.php">Cars for sale</a></li>
+                        <li><a href="cars-for-beginners.php">Cars for beginners</a></li>
+                        <li><a href="sell-your-car.php">Sell your car</a></li>
+                        <li><a href="News-and-videos.html">News and videos</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-news">
+        <br>
+        <h3>Sign up for a new account</h3>
+        <br>
+        <br>
+        <form onsubmit="return validateForm()">
+            <div class="row">
+                <div class="col-md-3">
+                    <input type="email" placeholder="Email" id="email"/>
+                    <p></p>
+                    <br>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-3">
+                    <input type="password" placeholder="Password" id="password"/>
+                    <p id="msgPassword"></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <input type="password" placeholder="Retype password" id="rePassword"/>
+                    <p id="msgRePassword"></p>
+                </div>
+            </div>
+            <p></p>
+            <br>
+            <button type="submit" class="sign-up-button">Continue</button>
+        </form>
+        <br>
+        <br>
+        <p></p>
+        <br>
+        <p id="paragraf-signup">By signing in or creating an account, you agree to our <a href="#">Privacy Notice</a> and <a href="#">Terms of Service</a>.</p>
+        <br>
+    </div>  
+
+    <script>
+        function validateForm(){
+            let password = document.getElementById('password').value,
+                msgPassword = document.getElementById('msgPassword'),
+                rePassword = document.getElementById('rePassword').value,
+                msgRePassword = document.getElementById('msgRePassword'),
+                valid = true;
+
+            if(password.length < 6){
+                msgPassword.innerHTML = 'Password is too short, it has to have a minimum of 6 characters';
+                valid = false;
+            } 
+            else {
+                msgPassword.innerHTML = '';
+            }
+
+            if(password !== rePassword){
+                msgRePassword.innerHTML = 'Password does not match';
+                valid = false;
+            } else {
+                msgRePassword.innerHTML = '';
+            }
+
+            return valid;
+        }
+    </script>
+</body>
+</html>

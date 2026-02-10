@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>News-and-videos</title>
+</head>
+
+<body>
+    <div class="top">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <img id="car_logo" src="car_logo1.jpeg" class="logo" alt="">
+                    <a id="name_logo" href="home.html">sCARs</a>
+                    <div class="clear"></div>
+                </div>
+                <div class="col-md-8">
+                    <ul class="navigation">
+                        <li><a href="cars-for-sale.php">Cars for sale</a></li>
+                        <li><a href="cars-for-beginners.php">Cars for beginners</a></li>
+                        <li><a href="sell-your-car.php">Sell your car</a></li>
+                        <li><a href="News-and-videos.html">News and videos</a></li>
+
+                    </ul>
+
+                </div>
+                <div class="col-md-2">
+                    <ul class="social">
+                        <li><img id="profile_pic" src="profile.jpeg"></li>
+                        <li><button id="signInBtn" class="sign-in-btn">Sign in</button></li>
+                        <li><button id="logoutBtn" class="logout-btn" style="display:none;">Log out</button></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-news">
+        <h1>News & videos</h1>
+        <p>The latest car news, videos and expert reviews, from sCARs independent automotive journalists</p>
+        <hr>
+        <h2>Latest news</h2>
+        <div class="row">
+            <div class="col-md-8">
+                <div class="left">
+                    <img src="range-rover.jpeg" id="poza0">
+
+                    <a href="Range-Rover-Problems.html">Range Rover' problems encountered during this year</a>
+                    <p></p>
+                    <img src="audi3.jpg" id="poza1">
+                    <a href="audi.html">Audi innovations and future changes</a>
+
+
+
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="aside">
+                    <img src="elon-musk.jpeg" id="poza2">
+                    <a href="tesla.html">Tesla - new innovations</a>
+                    <hr>
+                    <img src="max-verstappen.jpeg" id="poza3">
+                    <a href="max-verstappen.html">Christian Horner, anunţ ferm despre viitorul lui Max Verstappen </a>
+                    <hr>
+                    <img src="bmw1.jpg" id="poza4">
+                    <a href="bmw.html">The future of BMW</a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Sign in or create an account</h2>
+            <button class="social-btn google">Sign in with Google</button>
+            <button class="social-btn facebook">Sign in with Facebook</button>
+            <button class="social-btn apple">Sign in with Apple</button>
+            <hr>
+            <input type="email" placeholder="Email" />
+            <button class="email-btn">Continue</button>
+            <p>By signing in or creating an account, you agree to our <a href="#">Privacy Notice</a> and <a
+                    href="#">Terms of Service</a>.</p>
+            <p><a href="sign-up.html">Don't have an account?</a></p>
+        </div>
+    </div>
+
+    <div id="hovercontent">
+        <iframe id="hoveriframe"></iframe>
+    </div>
+    <script>
+
+
+
+        const linkuri = [
+            "Range-Rover-Problems.html",
+            "audi.html",
+            "tesla.html",
+            "max-verstappen.html",
+            "bmw.html"
+        ]
+
+        const hovercontent = document.querySelector('#hovercontent');
+        const hoveriframe = document.querySelector('#hoveriframe');
+        
+        linkuri.forEach((item, index) => {
+            const img = document.querySelector(`#poza${index}`);
+            
+            img.addEventListener('mouseenter', (event) => {
+                hoveriframe.src = item;
+                hoveriframe.onload = function () {
+                    var de = (this.contentDocument || this.contentWindow.document).documentElement;
+                    var bd = de.getElementsByTagName("body")[0];
+                    de.scrollTop = bd.scrollTop = Math.floor(600);
+                }
+                hovercontent.style.display = 'block';
+                hovercontent.style.left = `${event.pageX + 30}px`;
+                hovercontent.style.top = `${event.pageY - 650}px`;
+
+            });
+            img.addEventListener('mousemove', (event) => {
+                hovercontent.style.left = `${event.pageX + 30}px`;
+                hovercontent.style.top = `${event.pageY - 650}px`;
+                if(event.pageX > window.screen.width / 2) {
+
+                    hovercontent.style.left = `${event.pageX - 800 - 30}px`;
+                    hovercontent.style.top = `${event.pageY - 650}px`;
+                }
+            });
+
+            img.addEventListener('mouseleave', () => {
+                hovercontent.style.display = 'none';
+            });
+
+        })
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
